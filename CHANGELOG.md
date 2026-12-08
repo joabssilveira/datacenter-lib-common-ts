@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.6.2](https://github.com/joabssilveira/datacenter-lib-common-ts/compare/v1.6.1...v1.6.2) (2026-12-08)
+
 ### [1.6.1](https://github.com/joabssilveira/datacenter-lib-common-ts/compare/v1.6.0...v1.6.1) (2026-12-08)
 
 ## [1.6.0](https://github.com/joabssilveira/datacenter-lib-common-ts/compare/v1.5.1...v1.6.0) (2026-12-07)
