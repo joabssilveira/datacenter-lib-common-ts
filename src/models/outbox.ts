@@ -1,11 +1,11 @@
 // tipos de outbox_events
 // subsistemas podem extender seus tipos
 export const OutboxEventType = {
-  userCreated: 'user_created', // notificando que foi criado
-  userUpdated: 'user_updated', // notificando que foi atualizado
-  workgroupCreated: 'workgroup_created', // notificando que foi criado
-  workgroupUpdated: 'workgroup_updated', // notificando que foi alterado
-  workgroupRemoved: 'workgroup_removed', // notificando que foi removido
+  userCreated: 'dc:user_created', // notificando que foi criado
+  userUpdated: 'dc:user_updated', // notificando que foi atualizado
+  workgroupCreated: 'dc:workgroup_created', // notificando que foi criado
+  workgroupUpdated: 'dc:workgroup_updated', // notificando que foi alterado
+  workgroupRemoved: 'dc:workgroup_removed', // notificando que foi removido
 } as const
 export type OutboxEventType = typeof OutboxEventType[keyof typeof OutboxEventType]
 
