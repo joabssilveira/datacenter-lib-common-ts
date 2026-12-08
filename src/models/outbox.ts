@@ -75,11 +75,11 @@ export type OutboxEventListenerProcessStatus = typeof OutboxEventListenerProcess
 
 // representa a iteracao do agent em relacao ao outbox_events
 // no bando fica na tabela outbox_event_listener_processes
-export interface IOutboxEventListenerProcess {
+export interface IOutboxEventListenerProcess<TOutboxEvent = IOutboxEvent> {
   id: string,
   listenerId: string,
   outboxEventId: string,
-  outboxEvent?: IOutboxEvent,
+  outboxEvent?: TOutboxEvent,
 
   status: OutboxEventListenerProcessStatus,
   createdAt: Date,
