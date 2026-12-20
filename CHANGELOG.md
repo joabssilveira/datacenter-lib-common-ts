@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.8.0](https://github.com/joabssilveira/datacenter-lib-common-ts/compare/v1.7.0...v1.8.0) (2026-12-20)
+
+
+### Features
+
+* outbox updated_at ([8481f64](https://github.com/joabssilveira/datacenter-lib-common-ts/commit/8481f648ca754f547625255d7c2d3f041ec0da25))
+
 ## [1.7.0](https://github.com/joabssilveira/datacenter-lib-common-ts/compare/v1.6.2...v1.7.0) (2026-12-16)
 
 
