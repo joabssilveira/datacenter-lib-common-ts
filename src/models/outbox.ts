@@ -87,6 +87,8 @@ export interface IOutboxEventListenerProcess<TOutboxEvent = IOutboxEvent> {
   retryCount: number,
   message: string,
   correlationId: string,
+  // ultima atividade do agent sobre o registro
+  updatedAt?: Date,
 }
 
 // OutboxEventNotifyPayload é o conteúdo (pequeno, de propósito) enviado via pg_notify.
